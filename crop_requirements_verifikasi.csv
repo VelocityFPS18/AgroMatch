@@ -1,0 +1,19 @@
+﻿tanaman,item_faostat,t_abs_min,t_opt_min,t_opt_max,t_abs_max,r_abs_min,r_opt_min,r_opt_max,r_abs_max,e_abs_min,e_opt_min,e_opt_max,e_abs_max,t_abs_min_referensi,t_opt_min_referensi,t_opt_max_referensi,t_abs_max_referensi,r_abs_min_referensi,r_opt_min_referensi,r_opt_max_referensi,r_abs_max_referensi,e_abs_min_referensi,e_opt_min_referensi,e_opt_max_referensi,e_abs_max_referensi,sumber_dan_url,tanggal_akses,status_verifikasi
+Padi,Rice,18,22,30,35,1000,1200,2500,4000,0,0,800,1500,,,,,,,,,,,,,,,BELUM
+Jagung,Maize (corn),15,20,30,35,500,600,1500,2500,0,0,1200,1800,,,,,,,,,,,,,,,BELUM
+Singkong,"Cassava, fresh",18,22,30,35,600,1000,2000,3000,0,0,800,1500,,,,,,,,,,,,,,,BELUM
+Kelapa sawit,Oil palm fruit,22,24,30,32,1500,1800,3000,4000,0,0,400,700,,,,,,,,,,,,,,,BELUM
+Kelapa,"Coconuts, in shell",20,25,30,35,1000,1500,2500,3000,0,0,400,800,,,,,,,,,,,,,,,BELUM
+Karet,Natural rubber in primary forms,20,24,30,34,1500,2000,3000,4000,0,0,400,800,,,,,,,,,,,,,,,BELUM
+Kakao,Cocoa beans,18,21,30,32,1250,1500,2500,3000,0,0,600,1000,,,,,,,,,,,,,,,BELUM
+Kopi robusta,"Coffee, green",18,22,28,30,1200,1500,2500,3000,0,300,800,1200,,,,,,,,,,,,,,,BELUM
+Kopi arabika,"Coffee, green",14,17,23,26,1000,1200,2000,3000,600,1000,1800,2200,,,,,,,,,,,,,,,BELUM
+Teh,Tea leaves,10,15,25,30,1200,1500,3000,4000,400,800,1800,2200,,,,,,,,,,,,,,,BELUM
+Tebu,Sugar cane,20,24,30,35,1000,1200,2000,3000,0,0,800,1200,,,,,,,,,,,,,,,BELUM
+Pisang,Bananas,15,22,30,35,1000,1200,2500,4000,0,0,800,1500,,,,,,,,,,,,,,,BELUM
+Kentang,Potatoes,8,12,20,25,500,600,1200,2000,600,1000,2200,3000,,,,,,,,,,,,,,,BELUM
+Kubis,Cabbages,10,15,22,28,500,600,1500,2500,300,800,2000,2500,,,,,,,,,,,,,,,BELUM
+Tomat,Tomatoes,12,18,26,32,500,600,1500,2500,0,0,1500,2000,,,,,,,,,,,,,,,BELUM
+Cabai,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",15,20,30,35,600,800,1800,2500,0,0,1200,1800,,,,,,,,,,,,,,,BELUM
+Cengkeh,"Cloves (whole stems), raw",18,22,30,34,1200,1500,3000,4000,0,0,800,1200,,,,,,,,,,,,,,,BELUM
+Nanas,Pineapples,18,22,32,35,800,1000,2000,3000,0,0,600,1000,,,,,,,,,,,,,,,BELUM

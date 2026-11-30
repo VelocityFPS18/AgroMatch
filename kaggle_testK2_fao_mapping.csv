@@ -1,0 +1,13 @@
+﻿label_kaggle,item_faostat,kelompok,status_kandidat,Area_2024,Yield_mean,catatan
+rice,Rice,Pangan,A_KANDIDAT,10046135.0,5200.900000000001,
+maize,Maize (corn),Pangan,A_KANDIDAT,2548654.0,5641.02,
+banana,Bananas,Buah,A_KANDIDAT,152656.0,60308.95,Skor kualitas flag 0.68
+mango,"Mangoes, guavas and mangosteens",Buah,B_KANDIDAT_CATATAN,289744.0,13451.259999999998,Gabungan tiga spesies
+watermelon,Watermelons,Sayuran,A_KANDIDAT,31158.0,14597.690000000002,
+muskmelon,Cantaloupes and other melons,Buah,B_KANDIDAT_CATATAN,7997.0,16639.739999999998,Agregat melon
+orange,Oranges,Buah,A_KANDIDAT,67530.0,37499.39,Skor kualitas flag 0.65
+papaya,Papayas,Buah,A_KANDIDAT,12100.0,93886.47,
+coconut,"Coconuts, in shell",Perkebunan,A_KANDIDAT,2820000.0,6183.63,
+cotton,"Seed cotton, unginned",Serat/Industri,C_DATA_TERBATAS,235.0,195.43,"Skala sangat kecil (235 ha 2024), tidak stabil"
+coffee,"Coffee, green",Perkebunan,B_KANDIDAT_CATATAN,1269354.0,589.91,Gabungan arabika dan robusta; kebutuhan elevasi berbeda
+kidneybeans,"Beans, dry",Pangan,B_KANDIDAT_CATATAN,162085.0,1156.73,Agregat beberapa spesies kacang kering

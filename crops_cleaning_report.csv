@@ -1,0 +1,12 @@
+﻿tahap,pemeriksaan,hasil,keputusan
+C,Kolom dibuang,"['Domain Code', 'Domain', 'Area Code (M49)', 'Area', 'Year Code']",Terbukti konstan atau duplikat Year
+C,Kolom Note,48 terisi,Dipertahankan di versi long (metadata)
+E,Baris / komoditas,1800 / 60,Sesuai harapan
+E,Duplikasi Item-Year-Element,0,Tidak ada
+E,Missing kolom inti,0,"Tidak ada, tanpa imputasi"
+E,Nilai <= 0,0,Tidak ada
+E,Satuan,"{'Area harvested': ['ha'], 'Production': ['t'], 'Yield': ['kg/ha']}","Konsisten, tidak dikonversi"
+F,Wide vs long,selisih maks 0.0,Identik
+F,Metadata,"kelompok, status_kandidat, catatan, skor_kualitas_asumsi, stabilitas_rendah","Informasi tambahan, bukan filter. skor_kualitas memakai bobot asumsi"
+H,df_crops_valid tidak dimodifikasi,True,Terverifikasi dengan hash
+G,File output,"crops_cleaned_long.parquet, crops_cleaned.parquet, crops_cleaned.csv",Tersimpan

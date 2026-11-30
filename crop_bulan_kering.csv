@@ -1,0 +1,19 @@
+﻿tanaman,kering_opt_maks,kering_abs_maks,status_bulan_kering,keterangan_sumber
+Padi,3,6,draf,"Draf (sumber hanya memberi estimasi 0-1 bulan, belum dipakai)"
+Jagung,3,6,draf,"Draf (sumber hanya memberi estimasi 2-3 bulan, belum dipakai)"
+Singkong,4,7,draf,"Draf (sumber hanya memberi estimasi 4-6 bulan, belum dipakai)"
+Kelapa sawit,2,4,Juknis,Juknis Evaluasi Lahan 2003 (kelas S1-S3)
+Kelapa,2,6,Juknis,Juknis Evaluasi Lahan 2003 (kelas S1-S3)
+Karet,2,4,Juknis,Juknis Evaluasi Lahan 2003 (kelas S1-S3)
+Kakao,2,4,Juknis,Juknis Evaluasi Lahan 2003 (kelas S1-S3)
+Kopi robusta,3,6,Juknis,Juknis Evaluasi Lahan 2003 (kelas S1-S3)
+Kopi arabika,4,6,Juknis,Juknis Evaluasi Lahan 2003 (kelas S1-S3)
+Teh,2,4,Juknis,Juknis Evaluasi Lahan 2003 (kelas S1-S3)
+Tebu,4,6,draf,"Draf (sumber hanya memberi estimasi 2-3 bulan, belum dipakai)"
+Pisang,3,6,Juknis,Juknis Evaluasi Lahan 2003 (kelas S1-S3)
+Kentang,2,4,draf,"Draf (sumber hanya memberi estimasi 0-1 bulan, belum dipakai)"
+Kubis,2,4,draf,"Draf (sumber hanya memberi estimasi 1-2 bulan, belum dipakai)"
+Tomat,3,6,draf,"Draf (sumber hanya memberi estimasi 1-2 bulan, belum dipakai)"
+Cabai,3,6,draf,"Draf (sumber hanya memberi estimasi 1-2 bulan, belum dipakai)"
+Cengkeh,2,4,Juknis,Juknis Evaluasi Lahan 2003 (kelas S1-S3)
+Nanas,4,7,draf,"Draf (sumber hanya memberi estimasi 3-5 bulan, belum dipakai)"

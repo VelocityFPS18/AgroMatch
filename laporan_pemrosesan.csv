@@ -1,0 +1,56 @@
+﻿file,kelompok,status,jenis,jumlah_baris,keterangan
+"Produksi Tanaman Buah-buahan, 2015.csv",Buah-buahan (Pisang dan Nanas),BERHASIL,DATA PRODUKSI,910,Berhasil diubah ke format long
+"Produksi Tanaman Buah-buahan, 2016.csv",Buah-buahan (Pisang dan Nanas),BERHASIL,DATA PRODUKSI,910,Berhasil diubah ke format long
+"Produksi Tanaman Buah-buahan, 2017.csv",Buah-buahan (Pisang dan Nanas),BERHASIL,DATA PRODUKSI,910,Berhasil diubah ke format long
+"Produksi Tanaman Buah-buahan, 2018.csv",Buah-buahan (Pisang dan Nanas),BERHASIL,DATA PRODUKSI,798,Berhasil diubah ke format long
+"Produksi Tanaman Buah-buahan, 2019.csv",Buah-buahan (Pisang dan Nanas),BERHASIL,DATA PRODUKSI,910,Berhasil diubah ke format long
+"Produksi Tanaman Buah-buahan, 2020.csv",Buah-buahan (Pisang dan Nanas),BERHASIL,DATA PRODUKSI,910,Berhasil diubah ke format long
+"Produksi Tanaman Buah-buahan, 2021.csv",Buah-buahan (Pisang dan Nanas),BERHASIL,DATA PRODUKSI,778,Berhasil diubah ke format long
+"Produksi Tanaman Buah-buahan, 2022.csv",Buah-buahan (Pisang dan Nanas),BERHASIL,DATA PRODUKSI,840,Berhasil diubah ke format long
+"Produksi Tanaman Buah-buahan, 2023.csv",Buah-buahan (Pisang dan Nanas),BERHASIL,DATA PRODUKSI,789,Berhasil diubah ke format long
+C_Organik_Tanah_Indonesia.csv,Data Tanah Indonesia,BERHASIL,DATA TANAH,9633,Diproses sebagai data tanah
+Persebaran_pH_Tanah_Indonesia.csv,Data Tanah Indonesia,BERHASIL,DATA TANAH,9628,Diproses sebagai data tanah
+Tekstur_Tanah_Indonesia.csv,Data Tanah Indonesia,BERHASIL,DATA TANAH,9630,Diproses sebagai data tanah
+"Luas Panen, Produksi, dan Produktivitas Jagung Menurut Provinsi, 2020.csv",Jagung,BERHASIL,DATA PRODUKSI,102,Berhasil diubah ke format long
+"Luas Panen, Produksi, dan Produktivitas Jagung Menurut Provinsi, 2021.csv",Jagung,BERHASIL,DATA PRODUKSI,102,Berhasil diubah ke format long
+"Luas Panen, Produksi, dan Produktivitas Jagung Menurut Provinsi, 2022.csv",Jagung,BERHASIL,DATA PRODUKSI,105,Berhasil diubah ke format long
+"Luas Panen, Produksi, dan Produktivitas Jagung Menurut Provinsi, 2023.csv",Jagung,BERHASIL,DATA PRODUKSI,117,Berhasil diubah ke format long
+"Luas Panen, Produksi, dan Produktivitas Jagung Menurut Provinsi, 2024.csv",Jagung,BERHASIL,DATA PRODUKSI,114,Berhasil diubah ke format long
+"Luas Tanaman Perkebunan Menurut Provinsi, 2015.csv",Luas Lahan Kebun Setiap Provinsi Per Komoditas,BERHASIL,DATA PRODUKSI,195,Berhasil diubah ke format long
+"Luas Tanaman Perkebunan Menurut Provinsi, 2016.csv",Luas Lahan Kebun Setiap Provinsi Per Komoditas,BERHASIL,DATA PRODUKSI,193,Berhasil diubah ke format long
+"Luas Tanaman Perkebunan Menurut Provinsi, 2017.csv",Luas Lahan Kebun Setiap Provinsi Per Komoditas,BERHASIL,DATA PRODUKSI,193,Berhasil diubah ke format long
+"Luas Tanaman Perkebunan Menurut Provinsi, 2018.csv",Luas Lahan Kebun Setiap Provinsi Per Komoditas,BERHASIL,DATA PRODUKSI,193,Berhasil diubah ke format long
+"Luas Tanaman Perkebunan Menurut Provinsi, 2019.csv",Luas Lahan Kebun Setiap Provinsi Per Komoditas,BERHASIL,DATA PRODUKSI,194,Berhasil diubah ke format long
+"Luas Tanaman Perkebunan Menurut Provinsi, 2020.csv",Luas Lahan Kebun Setiap Provinsi Per Komoditas,BERHASIL,DATA PRODUKSI,194,Berhasil diubah ke format long
+"Luas Tanaman Perkebunan Menurut Provinsi, 2021.csv",Luas Lahan Kebun Setiap Provinsi Per Komoditas,BERHASIL,DATA PRODUKSI,196,Berhasil diubah ke format long
+"Luas Tanaman Perkebunan Menurut Provinsi, 2022.csv",Luas Lahan Kebun Setiap Provinsi Per Komoditas,BERHASIL,DATA PRODUKSI,312,Berhasil diubah ke format long
+"Luas Tanaman Perkebunan Menurut Provinsi, 2023.csv",Luas Lahan Kebun Setiap Provinsi Per Komoditas,BERHASIL,DATA PRODUKSI,312,Berhasil diubah ke format long
+"Luas Panen, Produksi, dan Produktivitas Padi Menurut Provinsi, 2018.csv",Padi,BERHASIL,DATA PRODUKSI,105,Berhasil diubah ke format long
+"Luas Panen, Produksi, dan Produktivitas Padi Menurut Provinsi, 2019.csv",Padi,BERHASIL,DATA PRODUKSI,105,Berhasil diubah ke format long
+"Luas Panen, Produksi, dan Produktivitas Padi Menurut Provinsi, 2020.csv",Padi,BERHASIL,DATA PRODUKSI,105,Berhasil diubah ke format long
+"Luas Panen, Produksi, dan Produktivitas Padi Menurut Provinsi, 2021.csv",Padi,BERHASIL,DATA PRODUKSI,105,Berhasil diubah ke format long
+"Luas Panen, Produksi, dan Produktivitas Padi Menurut Provinsi, 2022.csv",Padi,BERHASIL,DATA PRODUKSI,105,Berhasil diubah ke format long
+"Luas Panen, Produksi, dan Produktivitas Padi Menurut Provinsi, 2023.csv",Padi,BERHASIL,DATA PRODUKSI,117,Berhasil diubah ke format long
+"Luas Panen, Produksi, dan Produktivitas Padi Menurut Provinsi, 2024.csv",Padi,BERHASIL,DATA PRODUKSI,117,Berhasil diubah ke format long
+"Produksi Tanaman Perkebunan, 2014.csv","Perkebunan (Sawit, Kelapa, Karet, Kopi, Kakao, Tebu, Teh, Tembakau)",BERHASIL,DATA PRODUKSI,280,Berhasil diubah ke format long
+"Produksi Tanaman Perkebunan, 2015.csv","Perkebunan (Sawit, Kelapa, Karet, Kopi, Kakao, Tebu, Teh, Tembakau)",BERHASIL,DATA PRODUKSI,280,Berhasil diubah ke format long
+"Produksi Tanaman Perkebunan, 2016.csv","Perkebunan (Sawit, Kelapa, Karet, Kopi, Kakao, Tebu, Teh, Tembakau)",BERHASIL,DATA PRODUKSI,192,Berhasil diubah ke format long
+"Produksi Tanaman Perkebunan, 2017.csv","Perkebunan (Sawit, Kelapa, Karet, Kopi, Kakao, Tebu, Teh, Tembakau)",BERHASIL,DATA PRODUKSI,196,Berhasil diubah ke format long
+"Produksi Tanaman Perkebunan, 2018.csv","Perkebunan (Sawit, Kelapa, Karet, Kopi, Kakao, Tebu, Teh, Tembakau)",BERHASIL,DATA PRODUKSI,192,Berhasil diubah ke format long
+"Produksi Tanaman Perkebunan, 2019.csv","Perkebunan (Sawit, Kelapa, Karet, Kopi, Kakao, Tebu, Teh, Tembakau)",BERHASIL,DATA PRODUKSI,193,Berhasil diubah ke format long
+"Produksi Tanaman Perkebunan, 2020.csv","Perkebunan (Sawit, Kelapa, Karet, Kopi, Kakao, Tebu, Teh, Tembakau)",BERHASIL,DATA PRODUKSI,193,Berhasil diubah ke format long
+"Produksi Tanaman Perkebunan, 2021.csv","Perkebunan (Sawit, Kelapa, Karet, Kopi, Kakao, Tebu, Teh, Tembakau)",BERHASIL,DATA PRODUKSI,195,Berhasil diubah ke format long
+"Produksi Tanaman Perkebunan, 2022.csv","Perkebunan (Sawit, Kelapa, Karet, Kopi, Kakao, Tebu, Teh, Tembakau)",BERHASIL,DATA PRODUKSI,312,Berhasil diubah ke format long
+"Produksi Tanaman Perkebunan, 2023.csv","Perkebunan (Sawit, Kelapa, Karet, Kopi, Kakao, Tebu, Teh, Tembakau)",BERHASIL,DATA PRODUKSI,312,Berhasil diubah ke format long
+"Produksi Tanaman Sayuran, 2015.csv","Sayuran (Cabai, Tomat, Kubis, Kentang)",BERHASIL,DATA PRODUKSI,875,Berhasil diubah ke format long
+"Produksi Tanaman Sayuran, 2016.csv","Sayuran (Cabai, Tomat, Kubis, Kentang)",BERHASIL,DATA PRODUKSI,875,Berhasil diubah ke format long
+"Produksi Tanaman Sayuran, 2017.csv","Sayuran (Cabai, Tomat, Kubis, Kentang)",BERHASIL,DATA PRODUKSI,875,Berhasil diubah ke format long
+"Produksi Tanaman Sayuran, 2018.csv","Sayuran (Cabai, Tomat, Kubis, Kentang)",BERHASIL,DATA PRODUKSI,725,Berhasil diubah ke format long
+"Produksi Tanaman Sayuran, 2019.csv","Sayuran (Cabai, Tomat, Kubis, Kentang)",BERHASIL,DATA PRODUKSI,875,Berhasil diubah ke format long
+"Produksi Tanaman Sayuran, 2020.csv","Sayuran (Cabai, Tomat, Kubis, Kentang)",BERHASIL,DATA PRODUKSI,875,Berhasil diubah ke format long
+"Produksi Tanaman Sayuran, 2021.csv","Sayuran (Cabai, Tomat, Kubis, Kentang)",BERHASIL,DATA PRODUKSI,713,Berhasil diubah ke format long
+"Produksi Tanaman Sayuran, 2022.csv","Sayuran (Cabai, Tomat, Kubis, Kentang)",BERHASIL,DATA PRODUKSI,805,Berhasil diubah ke format long
+"Produksi Tanaman Sayuran, 2023.csv","Sayuran (Cabai, Tomat, Kubis, Kentang)",BERHASIL,DATA PRODUKSI,708,Berhasil diubah ke format long
+"Luas Panen, Produksi, dan Produktivitas Ubi Kayu, 2013.csv",Singkong (Dikit),BERHASIL,DATA PRODUKSI,45,Berhasil diubah ke format long
+"Luas Panen, Produksi, dan Produktivitas Ubi Kayu, 2014.csv",Singkong (Dikit),BERHASIL,DATA PRODUKSI,45,Berhasil diubah ke format long
+"Luas Panen, Produksi, dan Produktivitas Ubi Kayu, 2015.csv",Singkong (Dikit),BERHASIL,DATA PRODUKSI,45,Berhasil diubah ke format long

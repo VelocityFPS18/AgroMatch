@@ -1,0 +1,609 @@
+﻿tanaman,kunci,ktx_status,ktx_satuan,ktx_tahun,ktx_nilai,ktx_nasional,ktx_persen,ktx_peringkat
+Padi,aceh,tercatat,ha luas panen,2024,301196.35,10046135.47,2.998131479507114,8.0
+Padi,bali,tercatat,ha luas panen,2024,103803.93,10046135.47,1.0332722499112386,18.0
+Padi,banten,tercatat,ha luas panen,2024,299090.79,10046135.47,2.9771725744008903,9.0
+Padi,bengkulu,tercatat,ha luas panen,2024,55775.09,10046135.47,0.555189507115018,25.0
+Padi,gorontalo,tercatat,ha luas panen,2024,46952.15,10046135.47,0.46736528827636836,27.0
+Padi,jakarta,tercatat,ha luas panen,2024,498.31,10046135.47,0.004960215811224771,35.0
+Padi,jambi,tercatat,ha luas panen,2024,61625.68,10046135.47,0.613426726964095,22.0
+Padi,jawa barat,tercatat,ha luas panen,2024,1475362.09,10046135.47,14.685866962532609,3.0
+Padi,jawa tengah,tercatat,ha luas panen,2024,1554777.14,10046135.47,15.476370437596735,2.0
+Padi,jawa timur,tercatat,ha luas panen,2024,1616985.05,10046135.47,16.0955927264636,1.0
+Padi,kalimantan barat,tercatat,ha luas panen,2024,247207.72,10046135.47,2.4607245317188617,12.0
+Padi,kalimantan selatan,tercatat,ha luas panen,2024,246112.42,10046135.47,2.449821831837193,13.0
+Padi,kalimantan tengah,tercatat,ha luas panen,2024,111016.13,10046135.47,1.1050630397282508,17.0
+Padi,kalimantan timur,tercatat,ha luas panen,2024,63041.76,10046135.47,0.6275224954735753,21.0
+Padi,kalimantan utara,tercatat,ha luas panen,2024,8282.06,10046135.47,0.08244025799504771,31.0
+Padi,kep bangka belitung,tercatat,ha luas panen,2024,18202.56,10046135.47,0.1811896729280319,29.0
+Padi,kep riau,tercatat,ha luas panen,2024,113.33,10046135.47,0.0011280954784895012,37.0
+Padi,lampung,tercatat,ha luas panen,2024,531715.12,10046135.47,5.292732927878784,5.0
+Padi,maluku,tercatat,ha luas panen,2024,23947.35,10046135.47,0.23837375149391646,28.0
+Padi,maluku utara,tercatat,ha luas panen,2024,9366.71,10046135.47,0.09323694696304945,30.0
+Padi,nusa tenggara barat,tercatat,ha luas panen,2024,281717.84,10046135.47,2.8042409027956303,11.0
+Padi,nusa tenggara timur,tercatat,ha luas panen,2024,168727.24,10046135.47,1.6795238378365207,15.0
+Padi,papua,tercatat,ha luas panen,2024,1068.57,10046135.47,0.010636627419478744,34.0
+Padi,papua barat,tercatat,ha luas panen,2024,5121.13,10046135.47,0.050976119277834096,32.0
+Padi,papua barat daya,tercatat,ha luas panen,2024,363.87,10046135.47,0.0036219897799168337,36.0
+Padi,papua pegunungan,tercatat,ha luas panen,2024,9.66,10046135.47,9.615637803060602e-05,38.0
+Padi,papua selatan,tercatat,ha luas panen,2024,47168.57,10046135.47,0.4695195494910044,26.0
+Padi,papua tengah,tercatat,ha luas panen,2024,1436.12,10046135.47,0.014295248200550096,33.0
+Padi,riau,tercatat,ha luas panen,2024,56421.96,10046135.47,0.5616285005163283,24.0
+Padi,sulawesi barat,tercatat,ha luas panen,2024,63181.59,10046135.47,0.6289143739766829,20.0
+Padi,sulawesi selatan,tercatat,ha luas panen,2024,951308.6,10046135.47,9.469398485027595,4.0
+Padi,sulawesi tengah,tercatat,ha luas panen,2024,172606.22,10046135.47,1.7181355011132455,14.0
+Padi,sulawesi tenggara,tercatat,ha luas panen,2024,129999.61,10046135.47,1.2940260499991048,16.0
+Padi,sulawesi utara,tercatat,ha luas panen,2024,59121.96,10046135.47,0.5885045067981747,23.0
+Padi,sumatera barat,tercatat,ha luas panen,2024,295278.98,10046135.47,2.9392295264359993,10.0
+Padi,sumatera selatan,tercatat,ha luas panen,2024,521092.21,10046135.47,5.186991670141195,6.0
+Padi,sumatera utara,tercatat,ha luas panen,2024,419463.48,10046135.47,4.175371527216724,7.0
+Padi,yogyakarta,tercatat,ha luas panen,2024,96976.13,10046135.47,0.9653078070626495,19.0
+Jagung,aceh,tercatat,ha luas panen,2024,10090.26,2548654.0,0.39590544656120447,18.0
+Jagung,bali,tercatat,ha luas panen,2024,7669.79,2548654.0,0.30093492486622353,21.0
+Jagung,banten,tercatat,ha luas panen,2024,2112.0,2548654.0,0.08286727033171234,24.0
+Jagung,bengkulu,tercatat,ha luas panen,2024,9861.27,2548654.0,0.3869207040265175,19.0
+Jagung,gorontalo,tercatat,ha luas panen,2024,128230.6,2548654.0,5.031306721116323,7.0
+Jagung,jakarta,tidak_tercatat,ha luas panen,2024,,2548654.0,,
+Jagung,jambi,tercatat,ha luas panen,2024,1514.03,2548654.0,0.059405082055076906,25.0
+Jagung,jawa barat,tercatat,ha luas panen,2024,77992.51,2548654.0,3.0601450805013157,10.0
+Jagung,jawa tengah,tercatat,ha luas panen,2024,412338.4,2548654.0,16.17867313491749,2.0
+Jagung,jawa timur,tercatat,ha luas panen,2024,739157.3,2548654.0,29.0018692219501,1.0
+Jagung,kalimantan barat,tercatat,ha luas panen,2024,19449.93,2548654.0,0.7631451738839403,15.0
+Jagung,kalimantan selatan,tercatat,ha luas panen,2024,18766.21,2548654.0,0.7363184645699259,17.0
+Jagung,kalimantan tengah,tercatat,ha luas panen,2024,8555.57,2548654.0,0.3356897405454016,20.0
+Jagung,kalimantan timur,tercatat,ha luas panen,2024,919.3,2548654.0,0.036070019704518536,29.0
+Jagung,kalimantan utara,tercatat,ha luas panen,2024,209.95,2548654.0,0.008237681536999528,34.0
+Jagung,kep bangka belitung,tercatat,ha luas panen,2024,0.0,2548654.0,0.0,37.0
+Jagung,kep riau,tercatat,ha luas panen,2024,2.49,2548654.0,9.769862837403587e-05,36.0
+Jagung,lampung,tercatat,ha luas panen,2024,170016.6,2548654.0,6.670838803541007,6.0
+Jagung,maluku,tercatat,ha luas panen,2024,2239.28,2548654.0,0.08786127893390001,23.0
+Jagung,maluku utara,tercatat,ha luas panen,2024,1316.6,2548654.0,0.051658640207733184,26.0
+Jagung,nusa tenggara barat,tercatat,ha luas panen,2024,173759.8,2548654.0,6.817708484556946,5.0
+Jagung,nusa tenggara timur,tercatat,ha luas panen,2024,108816.1,2548654.0,4.269551692775873,8.0
+Jagung,papua,tercatat,ha luas panen,2024,990.34,2548654.0,0.038857373342948864,28.0
+Jagung,papua barat,tercatat,ha luas panen,2024,748.73,2548654.0,0.0293774674789124,30.0
+Jagung,papua barat daya,tercatat,ha luas panen,2024,228.28,2548654.0,0.008956884692861407,33.0
+Jagung,papua pegunungan,tercatat,ha luas panen,2024,48.23,2548654.0,0.001892371424289056,35.0
+Jagung,papua selatan,tercatat,ha luas panen,2024,408.72,2548654.0,0.01603670015623933,31.0
+Jagung,papua tengah,tercatat,ha luas panen,2024,1243.9,2548654.0,0.04880615415038683,27.0
+Jagung,riau,tercatat,ha luas panen,2024,327.17,2548654.0,0.012836971985997314,32.0
+Jagung,sulawesi barat,tercatat,ha luas panen,2024,6019.31,2548654.0,0.2361760364490433,22.0
+Jagung,sulawesi selatan,tercatat,ha luas panen,2024,191012.1,2548654.0,7.494626575439428,4.0
+Jagung,sulawesi tengah,tercatat,ha luas panen,2024,19061.15,2548654.0,0.7478908474826321,16.0
+Jagung,sulawesi tenggara,tercatat,ha luas panen,2024,20135.0,2548654.0,0.7900248523338201,14.0
+Jagung,sulawesi utara,tercatat,ha luas panen,2024,30190.23,2548654.0,1.1845558479103089,13.0
+Jagung,sumatera barat,tercatat,ha luas panen,2024,83918.48,2548654.0,3.2926587916602252,9.0
+Jagung,sumatera selatan,tercatat,ha luas panen,2024,53171.15,2548654.0,2.086244347016111,11.0
+Jagung,sumatera utara,tercatat,ha luas panen,2024,210586.1,2548654.0,8.262639809091388,3.0
+Jagung,yogyakarta,tercatat,ha luas panen,2024,37546.96,2548654.0,1.473207426351321,12.0
+Kelapa sawit,aceh,tercatat,ha luas tanam,2023,471360.0,15928710.0,2.959185018749164,8.0
+Kelapa sawit,bali,tercatat,ha luas tanam,2023,0.0,15928710.0,0.0,27.0
+Kelapa sawit,banten,tercatat,ha luas tanam,2023,18530.0,15928710.0,0.11633082653899783,21.0
+Kelapa sawit,bengkulu,tercatat,ha luas tanam,2023,418430.0,15928710.0,2.6268919454243314,11.0
+Kelapa sawit,gorontalo,tercatat,ha luas tanam,2023,12570.0,15928710.0,0.07891411168889383,23.0
+Kelapa sawit,jakarta,tercatat,ha luas tanam,2023,0.0,15928710.0,0.0,27.0
+Kelapa sawit,jambi,tercatat,ha luas tanam,2023,952150.0,15928710.0,5.977571316195725,7.0
+Kelapa sawit,jawa barat,tercatat,ha luas tanam,2023,15180.0,15928710.0,0.09529961936654004,22.0
+Kelapa sawit,jawa tengah,tercatat,ha luas tanam,2023,0.0,15928710.0,0.0,27.0
+Kelapa sawit,jawa timur,tercatat,ha luas tanam,2023,0.0,15928710.0,0.0,27.0
+Kelapa sawit,kalimantan barat,tercatat,ha luas tanam,2023,2133410.0,15928710.0,13.393488863818853,3.0
+Kelapa sawit,kalimantan selatan,tercatat,ha luas tanam,2023,470740.0,15928710.0,2.955292675929187,9.0
+Kelapa sawit,kalimantan tengah,tercatat,ha luas tanam,2023,2171000.0,15928710.0,13.629477842210699,2.0
+Kelapa sawit,kalimantan timur,tercatat,ha luas tanam,2023,1490950.0,15928710.0,9.36014278620177,4.0
+Kelapa sawit,kalimantan utara,tercatat,ha luas tanam,2023,237710.0,15928710.0,1.4923367931238625,13.0
+Kelapa sawit,kep bangka belitung,tercatat,ha luas tanam,2023,255720.0,15928710.0,1.6054030740719114,12.0
+Kelapa sawit,kep riau,tercatat,ha luas tanam,2023,7730.0,15928710.0,0.04852872580391005,25.0
+Kelapa sawit,lampung,tercatat,ha luas tanam,2023,197460.0,15928710.0,1.239648408439855,14.0
+Kelapa sawit,maluku,tercatat,ha luas tanam,2023,10200.0,15928710.0,0.06403531736091622,24.0
+Kelapa sawit,maluku utara,tercatat,ha luas tanam,2023,5560.0,15928710.0,0.03490552593398963,26.0
+Kelapa sawit,nusa tenggara barat,tercatat,ha luas tanam,2023,0.0,15928710.0,0.0,27.0
+Kelapa sawit,nusa tenggara timur,tercatat,ha luas tanam,2023,0.0,15928710.0,0.0,27.0
+Kelapa sawit,papua,tercatat,ha luas tanam,2023,144240.0,15928710.0,0.9055347231508389,16.0
+Kelapa sawit,papua barat,tercatat,ha luas tanam,2023,75980.0,15928710.0,0.47700033461592306,18.0
+Kelapa sawit,papua barat daya,tercatat,ha luas tanam,2023,0.0,15928710.0,0.0,27.0
+Kelapa sawit,papua pegunungan,tercatat,ha luas tanam,2023,0.0,15928710.0,0.0,27.0
+Kelapa sawit,papua selatan,tercatat,ha luas tanam,2023,0.0,15928710.0,0.0,27.0
+Kelapa sawit,papua tengah,tercatat,ha luas tanam,2023,0.0,15928710.0,0.0,27.0
+Kelapa sawit,riau,tercatat,ha luas tanam,2023,3401610.0,15928710.0,21.355213322359436,1.0
+Kelapa sawit,sulawesi barat,tercatat,ha luas tanam,2023,147270.0,15928710.0,0.9245569791904054,15.0
+Kelapa sawit,sulawesi selatan,tercatat,ha luas tanam,2023,54710.0,15928710.0,0.3434678640015419,20.0
+Kelapa sawit,sulawesi tengah,tercatat,ha luas tanam,2023,140860.0,15928710.0,0.8843151768096725,17.0
+Kelapa sawit,sulawesi tenggara,tercatat,ha luas tanam,2023,61790.0,15928710.0,0.3879159078167661,19.0
+Kelapa sawit,sulawesi utara,tercatat,ha luas tanam,2023,0.0,15928710.0,0.0,27.0
+Kelapa sawit,sumatera barat,tercatat,ha luas tanam,2023,440280.0,15928710.0,2.764065639967078,10.0
+Kelapa sawit,sumatera selatan,tercatat,ha luas tanam,2023,1241090.0,15928710.0,7.791528629750934,6.0
+Kelapa sawit,sumatera utara,tercatat,ha luas tanam,2023,1352230.0,15928710.0,8.489262470093308,5.0
+Kelapa sawit,yogyakarta,tercatat,ha luas tanam,2023,0.0,15928710.0,0.0,27.0
+Kelapa,aceh,tercatat,ha luas tanam,2023,102600.0,3315760.0,3.094313219292108,12.0
+Kelapa,bali,tercatat,ha luas tanam,2023,70140.0,3315760.0,2.1153521364634353,19.0
+Kelapa,banten,tercatat,ha luas tanam,2023,74610.0,3315760.0,2.250162858590489,17.0
+Kelapa,bengkulu,tercatat,ha luas tanam,2023,8780.0,3315760.0,0.26479600453591334,31.0
+Kelapa,gorontalo,tercatat,ha luas tanam,2023,71930.0,3315760.0,2.1693367433107342,18.0
+Kelapa,jakarta,tercatat,ha luas tanam,2023,0.0,3315760.0,0.0,38.0
+Kelapa,jambi,tercatat,ha luas tanam,2023,115580.0,3315760.0,3.4857770164306223,9.0
+Kelapa,jawa barat,tercatat,ha luas tanam,2023,146670.0,3315760.0,4.423420271672256,7.0
+Kelapa,jawa tengah,tercatat,ha luas tanam,2023,191700.0,3315760.0,5.78147996236157,6.0
+Kelapa,jawa timur,tercatat,ha luas tanam,2023,222710.0,3315760.0,6.716710497744106,3.0
+Kelapa,kalimantan barat,tercatat,ha luas tanam,2023,93590.0,3315760.0,2.82258064516129,13.0
+Kelapa,kalimantan selatan,tercatat,ha luas tanam,2023,36580.0,3315760.0,1.1032161555721767,26.0
+Kelapa,kalimantan tengah,tercatat,ha luas tanam,2023,37050.0,3315760.0,1.1173908847443723,25.0
+Kelapa,kalimantan timur,tercatat,ha luas tanam,2023,19620.0,3315760.0,0.5917195454435785,28.0
+Kelapa,kalimantan utara,tercatat,ha luas tanam,2023,1280.0,3315760.0,0.038603517745554566,36.0
+Kelapa,kep bangka belitung,tercatat,ha luas tanam,2023,8610.0,3315760.0,0.25966897483533186,32.0
+Kelapa,kep riau,tercatat,ha luas tanam,2023,32750.0,3315760.0,0.9877071923178999,27.0
+Kelapa,lampung,tercatat,ha luas tanam,2023,90920.0,3315760.0,2.7420561198639226,15.0
+Kelapa,maluku,tercatat,ha luas tanam,2023,114740.0,3315760.0,3.460443457910102,10.0
+Kelapa,maluku utara,tercatat,ha luas tanam,2023,204410.0,3315760.0,6.164800829975632,5.0
+Kelapa,nusa tenggara barat,tercatat,ha luas tanam,2023,57870.0,3315760.0,1.745301228074408,22.0
+Kelapa,nusa tenggara timur,tercatat,ha luas tanam,2023,132260.0,3315760.0,3.9888291070523803,8.0
+Kelapa,papua,tercatat,ha luas tanam,2023,16290.0,3315760.0,0.49129008130865925,30.0
+Kelapa,papua barat,tercatat,ha luas tanam,2023,5300.0,3315760.0,0.15984269066518686,34.0
+Kelapa,papua barat daya,tercatat,ha luas tanam,2023,17840.0,3315760.0,0.5380365285786668,29.0
+Kelapa,papua pegunungan,tercatat,ha luas tanam,2023,100.0,3315760.0,0.0030158998238714505,37.0
+Kelapa,papua selatan,tercatat,ha luas tanam,2023,6070.0,3315760.0,0.18306511930899705,33.0
+Kelapa,papua tengah,tercatat,ha luas tanam,2023,3420.0,3315760.0,0.10314377397640359,35.0
+Kelapa,riau,tercatat,ha luas tanam,2023,440480.0,3315760.0,13.284435544188963,1.0
+Kelapa,sulawesi barat,tercatat,ha luas tanam,2023,42800.0,3315760.0,1.2908051246169807,23.0
+Kelapa,sulawesi selatan,tercatat,ha luas tanam,2023,91640.0,3315760.0,2.763770598595797,14.0
+Kelapa,sulawesi tengah,tercatat,ha luas tanam,2023,219310.0,3315760.0,6.614169903732478,4.0
+Kelapa,sulawesi tenggara,tercatat,ha luas tanam,2023,62050.0,3315760.0,1.8713658407122347,21.0
+Kelapa,sulawesi utara,tercatat,ha luas tanam,2023,272380.0,3315760.0,8.214707940261057,2.0
+Kelapa,sumatera barat,tercatat,ha luas tanam,2023,85240.0,3315760.0,2.5707530098680245,16.0
+Kelapa,sumatera selatan,tercatat,ha luas tanam,2023,68260.0,3315760.0,2.058653219774652,20.0
+Kelapa,sumatera utara,tercatat,ha luas tanam,2023,111450.0,3315760.0,3.3612203537047316,11.0
+Kelapa,yogyakarta,tercatat,ha luas tanam,2023,38720.0,3315760.0,1.1677564118030255,24.0
+Karet,aceh,tercatat,ha luas tanam,2023,71890.0,3152740.0,2.2802387764293917,11.0
+Karet,bali,tercatat,ha luas tanam,2023,0.0,3152740.0,0.0,26.0
+Karet,banten,tercatat,ha luas tanam,2023,10910.0,3152740.0,0.3460481993440626,18.0
+Karet,bengkulu,tercatat,ha luas tanam,2023,89490.0,3152740.0,2.8384833509899328,10.0
+Karet,gorontalo,tercatat,ha luas tanam,2023,0.0,3152740.0,0.0,26.0
+Karet,jakarta,tercatat,ha luas tanam,2023,0.0,3152740.0,0.0,26.0
+Karet,jambi,tercatat,ha luas tanam,2023,375750.0,3152740.0,11.918204482450186,2.0
+Karet,jawa barat,tercatat,ha luas tanam,2023,40210.0,3152740.0,1.275398542220418,13.0
+Karet,jawa tengah,tercatat,ha luas tanam,2023,27700.0,3152740.0,0.8786008360981241,15.0
+Karet,jawa timur,tercatat,ha luas tanam,2023,20680.0,3152740.0,0.6559373751086357,17.0
+Karet,kalimantan barat,tercatat,ha luas tanam,2023,302700.0,3152740.0,9.601172313606577,4.0
+Karet,kalimantan selatan,tercatat,ha luas tanam,2023,182210.0,3152740.0,5.7794172687884195,7.0
+Karet,kalimantan tengah,tercatat,ha luas tanam,2023,274040.0,3152740.0,8.692121773441515,5.0
+Karet,kalimantan timur,tercatat,ha luas tanam,2023,67500.0,3152740.0,2.14099481720662,12.0
+Karet,kalimantan utara,tercatat,ha luas tanam,2023,2090.0,3152740.0,0.06629154322906425,23.0
+Karet,kep bangka belitung,tercatat,ha luas tanam,2023,36910.0,3152740.0,1.1707276844903163,14.0
+Karet,kep riau,tercatat,ha luas tanam,2023,21050.0,3152740.0,0.6676731985511015,16.0
+Karet,lampung,tercatat,ha luas tanam,2023,144370.0,3152740.0,4.579191433483256,8.0
+Karet,maluku,tercatat,ha luas tanam,2023,5920.0,3152740.0,0.18777317507945468,21.0
+Karet,maluku utara,tercatat,ha luas tanam,2023,0.0,3152740.0,0.0,26.0
+Karet,nusa tenggara barat,tercatat,ha luas tanam,2023,0.0,3152740.0,0.0,26.0
+Karet,nusa tenggara timur,tercatat,ha luas tanam,2023,0.0,3152740.0,0.0,26.0
+Karet,papua,tercatat,ha luas tanam,2023,0.0,3152740.0,0.0,26.0
+Karet,papua barat,tercatat,ha luas tanam,2023,0.0,3152740.0,0.0,26.0
+Karet,papua barat daya,tercatat,ha luas tanam,2023,0.0,3152740.0,0.0,26.0
+Karet,papua pegunungan,tercatat,ha luas tanam,2023,0.0,3152740.0,0.0,26.0
+Karet,papua selatan,tercatat,ha luas tanam,2023,8730.0,3152740.0,0.27690199635872287,19.0
+Karet,papua tengah,tercatat,ha luas tanam,2023,0.0,3152740.0,0.0,26.0
+Karet,riau,tercatat,ha luas tanam,2023,225340.0,3152740.0,7.147433660879108,6.0
+Karet,sulawesi barat,tercatat,ha luas tanam,2023,0.0,3152740.0,0.0,26.0
+Karet,sulawesi selatan,tercatat,ha luas tanam,2023,8150.0,3152740.0,0.25850530015161416,20.0
+Karet,sulawesi tengah,tercatat,ha luas tanam,2023,5180.0,3152740.0,0.16430152819452284,22.0
+Karet,sulawesi tenggara,tercatat,ha luas tanam,2023,800.0,3152740.0,0.0253747533891155,24.0
+Karet,sulawesi utara,tercatat,ha luas tanam,2023,0.0,3152740.0,0.0,26.0
+Karet,sumatera barat,tercatat,ha luas tanam,2023,114450.0,3152740.0,3.6301756567303363,9.0
+Karet,sumatera selatan,tercatat,ha luas tanam,2023,773340.0,3152740.0,24.529139732423225,1.0
+Karet,sumatera utara,tercatat,ha luas tanam,2023,343270.0,3152740.0,10.887989494852098,3.0
+Karet,yogyakarta,tercatat,ha luas tanam,2023,60.0,3152740.0,0.0019031065041836624,25.0
+Kakao,aceh,tercatat,ha luas tanam,2023,93430.0,1393390.0,6.705229691615412,5.0
+Kakao,bali,tercatat,ha luas tanam,2023,13490.0,1393390.0,0.9681424439675899,15.0
+Kakao,banten,tercatat,ha luas tanam,2023,7600.0,1393390.0,0.5454323627986422,19.0
+Kakao,bengkulu,tercatat,ha luas tanam,2023,5490.0,1393390.0,0.3940031147058613,22.0
+Kakao,gorontalo,tercatat,ha luas tanam,2023,13010.0,1393390.0,0.933694084211886,16.0
+Kakao,jakarta,tercatat,ha luas tanam,2023,0.0,1393390.0,0.0,38.0
+Kakao,jambi,tercatat,ha luas tanam,2023,2170.0,1393390.0,0.15573529306224387,32.0
+Kakao,jawa barat,tercatat,ha luas tanam,2023,5180.0,1393390.0,0.3717552156969693,23.0
+Kakao,jawa tengah,tercatat,ha luas tanam,2023,4550.0,1393390.0,0.3265417435176081,25.0
+Kakao,jawa timur,tercatat,ha luas tanam,2023,39150.0,1393390.0,2.8096943425745846,10.0
+Kakao,kalimantan barat,tercatat,ha luas tanam,2023,4210.0,1393390.0,0.3021408220239846,27.0
+Kakao,kalimantan selatan,tercatat,ha luas tanam,2023,350.0,1393390.0,0.025118595655200623,34.0
+Kakao,kalimantan tengah,tercatat,ha luas tanam,2023,3150.0,1393390.0,0.22606736089680565,30.0
+Kakao,kalimantan timur,tercatat,ha luas tanam,2023,7640.0,1393390.0,0.5483030594449507,18.0
+Kakao,kalimantan utara,tercatat,ha luas tanam,2023,2860.0,1393390.0,0.20525481021106798,31.0
+Kakao,kep bangka belitung,tercatat,ha luas tanam,2023,570.0,1393390.0,0.040907427209898164,33.0
+Kakao,kep riau,tercatat,ha luas tanam,2023,30.0,1393390.0,0.002153022484731482,36.0
+Kakao,lampung,tercatat,ha luas tanam,2023,76540.0,1393390.0,5.493078032711588,6.0
+Kakao,maluku,tercatat,ha luas tanam,2023,24030.0,1393390.0,1.7245710102699172,12.0
+Kakao,maluku utara,tercatat,ha luas tanam,2023,22210.0,1393390.0,1.593954312862874,13.0
+Kakao,nusa tenggara barat,tercatat,ha luas tanam,2023,7590.0,1393390.0,0.5447146886370651,20.0
+Kakao,nusa tenggara timur,tercatat,ha luas tanam,2023,61070.0,1393390.0,4.382836104751721,8.0
+Kakao,papua,tercatat,ha luas tanam,2023,29750.0,1393390.0,2.135080630692053,11.0
+Kakao,papua barat,tercatat,ha luas tanam,2023,6960.0,1393390.0,0.49950121645770384,21.0
+Kakao,papua barat daya,tercatat,ha luas tanam,2023,4360.0,1393390.0,0.3129059344476421,26.0
+Kakao,papua pegunungan,tercatat,ha luas tanam,2023,30.0,1393390.0,0.002153022484731482,36.0
+Kakao,papua selatan,tercatat,ha luas tanam,2023,90.0,1393390.0,0.006459067454194447,35.0
+Kakao,papua tengah,tercatat,ha luas tanam,2023,3180.0,1393390.0,0.22822038338153713,29.0
+Kakao,riau,tercatat,ha luas tanam,2023,3470.0,1393390.0,0.24903293406727478,28.0
+Kakao,sulawesi barat,tercatat,ha luas tanam,2023,141520.0,1393390.0,10.156524734639978,4.0
+Kakao,sulawesi selatan,tercatat,ha luas tanam,2023,176220.0,1393390.0,12.646854075312728,3.0
+Kakao,sulawesi tengah,tercatat,ha luas tanam,2023,267250.0,1393390.0,19.17984196814962,1.0
+Kakao,sulawesi tenggara,tercatat,ha luas tanam,2023,217900.0,1393390.0,15.638119980766332,2.0
+Kakao,sulawesi utara,tercatat,ha luas tanam,2023,16770.0,1393390.0,1.2035395689648987,14.0
+Kakao,sumatera barat,tercatat,ha luas tanam,2023,63420.0,1393390.0,4.5514895327223535,7.0
+Kakao,sumatera selatan,tercatat,ha luas tanam,2023,9740.0,1393390.0,0.6990146333761545,17.0
+Kakao,sumatera utara,tercatat,ha luas tanam,2023,53410.0,1393390.0,3.8330976969836152,9.0
+Kakao,yogyakarta,tercatat,ha luas tanam,2023,5020.0,1393390.0,0.36027242911173474,24.0
+Kopi robusta,aceh,tercatat,ha luas tanam (total kopi),2023,113970.0,1266850.0,8.996329478628093,3.0
+Kopi robusta,bali,tercatat,ha luas tanam (total kopi),2023,33780.0,1266850.0,2.6664561708173817,11.0
+Kopi robusta,banten,tercatat,ha luas tanam (total kopi),2023,6250.0,1266850.0,0.49334964676165294,21.0
+Kopi robusta,bengkulu,tercatat,ha luas tanam (total kopi),2023,90890.0,1266850.0,7.174487903066662,6.0
+Kopi robusta,gorontalo,tercatat,ha luas tanam (total kopi),2023,1310.0,1266850.0,0.10340608596124246,28.0
+Kopi robusta,jakarta,tercatat,ha luas tanam (total kopi),2023,0.0,1266850.0,0.0,37.0
+Kopi robusta,jambi,tercatat,ha luas tanam (total kopi),2023,31300.0,1266850.0,2.4706950309823577,12.0
+Kopi robusta,jawa barat,tercatat,ha luas tanam (total kopi),2023,54240.0,1266850.0,4.281485574456329,9.0
+Kopi robusta,jawa tengah,tercatat,ha luas tanam (total kopi),2023,50150.0,1266850.0,3.9586375656155033,10.0
+Kopi robusta,jawa timur,tercatat,ha luas tanam (total kopi),2023,91310.0,1266850.0,7.207640999329044,5.0
+Kopi robusta,kalimantan barat,tercatat,ha luas tanam (total kopi),2023,7450.0,1266850.0,0.5880727789398903,20.0
+Kopi robusta,kalimantan selatan,tercatat,ha luas tanam (total kopi),2023,2230.0,1266850.0,0.17602715396455776,24.0
+Kopi robusta,kalimantan tengah,tercatat,ha luas tanam (total kopi),2023,2070.0,1266850.0,0.16339740300745945,25.0
+Kopi robusta,kalimantan timur,tercatat,ha luas tanam (total kopi),2023,1330.0,1266850.0,0.10498480483087974,27.0
+Kopi robusta,kalimantan utara,tercatat,ha luas tanam (total kopi),2023,920.0,1266850.0,0.0726210680033153,30.0
+Kopi robusta,kep bangka belitung,tercatat,ha luas tanam (total kopi),2023,350.0,1266850.0,0.027627580218652564,33.0
+Kopi robusta,kep riau,tercatat,ha luas tanam (total kopi),2023,20.0,1266850.0,0.0015787188696372893,36.0
+Kopi robusta,lampung,tercatat,ha luas tanam (total kopi),2023,152610.0,1266850.0,12.046414334767336,2.0
+Kopi robusta,maluku,tercatat,ha luas tanam (total kopi),2023,1310.0,1266850.0,0.10340608596124246,28.0
+Kopi robusta,maluku utara,tercatat,ha luas tanam (total kopi),2023,390.0,1266850.0,0.03078501795792714,31.0
+Kopi robusta,nusa tenggara barat,tercatat,ha luas tanam (total kopi),2023,14040.0,1266850.0,1.1082606464853773,15.0
+Kopi robusta,nusa tenggara timur,tercatat,ha luas tanam (total kopi),2023,75550.0,1266850.0,5.9636105300548605,8.0
+Kopi robusta,papua,tercatat,ha luas tanam (total kopi),2023,370.0,1266850.0,0.029206299088289853,32.0
+Kopi robusta,papua barat,tercatat,ha luas tanam (total kopi),2023,170.0,1266850.0,0.01341911039191696,34.0
+Kopi robusta,papua barat daya,tercatat,ha luas tanam (total kopi),2023,90.0,1266850.0,0.0071042349133678025,35.0
+Kopi robusta,papua pegunungan,tercatat,ha luas tanam (total kopi),2023,10200.0,1266850.0,0.8051466235150175,17.0
+Kopi robusta,papua selatan,tercatat,ha luas tanam (total kopi),2023,0.0,1266850.0,0.0,37.0
+Kopi robusta,papua tengah,tercatat,ha luas tanam (total kopi),2023,4250.0,1266850.0,0.335477759797924,23.0
+Kopi robusta,riau,tercatat,ha luas tanam (total kopi),2023,4330.0,1266850.0,0.34179263527647313,22.0
+Kopi robusta,sulawesi barat,tercatat,ha luas tanam (total kopi),2023,16660.0,1266850.0,1.3150728184078622,14.0
+Kopi robusta,sulawesi selatan,tercatat,ha luas tanam (total kopi),2023,79130.0,1266850.0,6.246201207719936,7.0
+Kopi robusta,sulawesi tengah,tercatat,ha luas tanam (total kopi),2023,11270.0,1266850.0,0.8896080830406125,16.0
+Kopi robusta,sulawesi tenggara,tercatat,ha luas tanam (total kopi),2023,9560.0,1266850.0,0.7546276196866243,18.0
+Kopi robusta,sulawesi utara,tercatat,ha luas tanam (total kopi),2023,7790.0,1266850.0,0.6149109997237242,19.0
+Kopi robusta,sumatera barat,tercatat,ha luas tanam (total kopi),2023,23770.0,1266850.0,1.8763073765639182,13.0
+Kopi robusta,sumatera selatan,tercatat,ha luas tanam (total kopi),2023,267380.0,1266850.0,21.10589256818092,1.0
+Kopi robusta,sumatera utara,tercatat,ha luas tanam (total kopi),2023,98590.0,1266850.0,7.782294667877018,4.0
+Kopi robusta,yogyakarta,tercatat,ha luas tanam (total kopi),2023,1840.0,1266850.0,0.1452421360066306,26.0
+Kopi arabika,aceh,tercatat,ha luas tanam (total kopi),2023,113970.0,1266850.0,8.996329478628093,3.0
+Kopi arabika,bali,tercatat,ha luas tanam (total kopi),2023,33780.0,1266850.0,2.6664561708173817,11.0
+Kopi arabika,banten,tercatat,ha luas tanam (total kopi),2023,6250.0,1266850.0,0.49334964676165294,21.0
+Kopi arabika,bengkulu,tercatat,ha luas tanam (total kopi),2023,90890.0,1266850.0,7.174487903066662,6.0
+Kopi arabika,gorontalo,tercatat,ha luas tanam (total kopi),2023,1310.0,1266850.0,0.10340608596124246,28.0
+Kopi arabika,jakarta,tercatat,ha luas tanam (total kopi),2023,0.0,1266850.0,0.0,37.0
+Kopi arabika,jambi,tercatat,ha luas tanam (total kopi),2023,31300.0,1266850.0,2.4706950309823577,12.0
+Kopi arabika,jawa barat,tercatat,ha luas tanam (total kopi),2023,54240.0,1266850.0,4.281485574456329,9.0
+Kopi arabika,jawa tengah,tercatat,ha luas tanam (total kopi),2023,50150.0,1266850.0,3.9586375656155033,10.0
+Kopi arabika,jawa timur,tercatat,ha luas tanam (total kopi),2023,91310.0,1266850.0,7.207640999329044,5.0
+Kopi arabika,kalimantan barat,tercatat,ha luas tanam (total kopi),2023,7450.0,1266850.0,0.5880727789398903,20.0
+Kopi arabika,kalimantan selatan,tercatat,ha luas tanam (total kopi),2023,2230.0,1266850.0,0.17602715396455776,24.0
+Kopi arabika,kalimantan tengah,tercatat,ha luas tanam (total kopi),2023,2070.0,1266850.0,0.16339740300745945,25.0
+Kopi arabika,kalimantan timur,tercatat,ha luas tanam (total kopi),2023,1330.0,1266850.0,0.10498480483087974,27.0
+Kopi arabika,kalimantan utara,tercatat,ha luas tanam (total kopi),2023,920.0,1266850.0,0.0726210680033153,30.0
+Kopi arabika,kep bangka belitung,tercatat,ha luas tanam (total kopi),2023,350.0,1266850.0,0.027627580218652564,33.0
+Kopi arabika,kep riau,tercatat,ha luas tanam (total kopi),2023,20.0,1266850.0,0.0015787188696372893,36.0
+Kopi arabika,lampung,tercatat,ha luas tanam (total kopi),2023,152610.0,1266850.0,12.046414334767336,2.0
+Kopi arabika,maluku,tercatat,ha luas tanam (total kopi),2023,1310.0,1266850.0,0.10340608596124246,28.0
+Kopi arabika,maluku utara,tercatat,ha luas tanam (total kopi),2023,390.0,1266850.0,0.03078501795792714,31.0
+Kopi arabika,nusa tenggara barat,tercatat,ha luas tanam (total kopi),2023,14040.0,1266850.0,1.1082606464853773,15.0
+Kopi arabika,nusa tenggara timur,tercatat,ha luas tanam (total kopi),2023,75550.0,1266850.0,5.9636105300548605,8.0
+Kopi arabika,papua,tercatat,ha luas tanam (total kopi),2023,370.0,1266850.0,0.029206299088289853,32.0
+Kopi arabika,papua barat,tercatat,ha luas tanam (total kopi),2023,170.0,1266850.0,0.01341911039191696,34.0
+Kopi arabika,papua barat daya,tercatat,ha luas tanam (total kopi),2023,90.0,1266850.0,0.0071042349133678025,35.0
+Kopi arabika,papua pegunungan,tercatat,ha luas tanam (total kopi),2023,10200.0,1266850.0,0.8051466235150175,17.0
+Kopi arabika,papua selatan,tercatat,ha luas tanam (total kopi),2023,0.0,1266850.0,0.0,37.0
+Kopi arabika,papua tengah,tercatat,ha luas tanam (total kopi),2023,4250.0,1266850.0,0.335477759797924,23.0
+Kopi arabika,riau,tercatat,ha luas tanam (total kopi),2023,4330.0,1266850.0,0.34179263527647313,22.0
+Kopi arabika,sulawesi barat,tercatat,ha luas tanam (total kopi),2023,16660.0,1266850.0,1.3150728184078622,14.0
+Kopi arabika,sulawesi selatan,tercatat,ha luas tanam (total kopi),2023,79130.0,1266850.0,6.246201207719936,7.0
+Kopi arabika,sulawesi tengah,tercatat,ha luas tanam (total kopi),2023,11270.0,1266850.0,0.8896080830406125,16.0
+Kopi arabika,sulawesi tenggara,tercatat,ha luas tanam (total kopi),2023,9560.0,1266850.0,0.7546276196866243,18.0
+Kopi arabika,sulawesi utara,tercatat,ha luas tanam (total kopi),2023,7790.0,1266850.0,0.6149109997237242,19.0
+Kopi arabika,sumatera barat,tercatat,ha luas tanam (total kopi),2023,23770.0,1266850.0,1.8763073765639182,13.0
+Kopi arabika,sumatera selatan,tercatat,ha luas tanam (total kopi),2023,267380.0,1266850.0,21.10589256818092,1.0
+Kopi arabika,sumatera utara,tercatat,ha luas tanam (total kopi),2023,98590.0,1266850.0,7.782294667877018,4.0
+Kopi arabika,yogyakarta,tercatat,ha luas tanam (total kopi),2023,1840.0,1266850.0,0.1452421360066306,26.0
+Teh,aceh,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,bali,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,banten,tercatat,ha luas tanam,2023,50.0,97560.0,0.05125051250512505,10.0
+Teh,bengkulu,tercatat,ha luas tanam,2023,910.0,97560.0,0.932759327593276,8.0
+Teh,gorontalo,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,jakarta,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,jambi,tercatat,ha luas tanam,2023,1800.0,97560.0,1.8450184501845017,4.0
+Teh,jawa barat,tercatat,ha luas tanam,2023,75800.0,97560.0,77.69577695776958,1.0
+Teh,jawa tengah,tercatat,ha luas tanam,2023,8280.0,97560.0,8.487084870848708,2.0
+Teh,jawa timur,tercatat,ha luas tanam,2023,1550.0,97560.0,1.5887658876588766,5.0
+Teh,kalimantan barat,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,kalimantan selatan,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,kalimantan tengah,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,kalimantan timur,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,kalimantan utara,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,kep bangka belitung,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,kep riau,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,lampung,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,maluku,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,maluku utara,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,nusa tenggara barat,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,nusa tenggara timur,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,papua,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,papua barat,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,papua barat daya,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,papua pegunungan,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,papua selatan,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,papua tengah,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,riau,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,sulawesi barat,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,sulawesi selatan,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,sulawesi tengah,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,sulawesi tenggara,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,sulawesi utara,tercatat,ha luas tanam,2023,0.0,97560.0,0.0,11.0
+Teh,sumatera barat,tercatat,ha luas tanam,2023,1390.0,97560.0,1.4247642476424764,7.0
+Teh,sumatera selatan,tercatat,ha luas tanam,2023,1520.0,97560.0,1.5580155801558015,6.0
+Teh,sumatera utara,tercatat,ha luas tanam,2023,6120.0,97560.0,6.273062730627306,3.0
+Teh,yogyakarta,tercatat,ha luas tanam,2023,140.0,97560.0,0.14350143501435014,9.0
+Tebu,aceh,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,bali,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,banten,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,bengkulu,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,gorontalo,tercatat,ha luas tanam,2023,9810.0,489340.0,2.004741079821801,6.0
+Tebu,jakarta,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,jambi,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,jawa barat,tercatat,ha luas tanam,2023,16200.0,489340.0,3.310581599705726,5.0
+Tebu,jawa tengah,tercatat,ha luas tanam,2023,50120.0,489340.0,10.242367270200678,3.0
+Tebu,jawa timur,tercatat,ha luas tanam,2023,215470.0,489340.0,44.032778844974864,1.0
+Tebu,kalimantan barat,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,kalimantan selatan,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,kalimantan tengah,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,kalimantan timur,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,kalimantan utara,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,kep bangka belitung,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,kep riau,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,lampung,tercatat,ha luas tanam,2023,140380.0,489340.0,28.687620059672213,2.0
+Tebu,maluku,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,maluku utara,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,nusa tenggara barat,tercatat,ha luas tanam,2023,4010.0,489340.0,0.8194711243716025,9.0
+Tebu,nusa tenggara timur,tercatat,ha luas tanam,2023,2240.0,489340.0,0.4577594310704214,11.0
+Tebu,papua,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,papua barat,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,papua barat daya,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,papua pegunungan,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,papua selatan,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,papua tengah,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,riau,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,sulawesi barat,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,sulawesi selatan,tercatat,ha luas tanam,2023,8620.0,489340.0,1.7615563820656395,7.0
+Tebu,sulawesi tengah,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,sulawesi tenggara,tercatat,ha luas tanam,2023,3130.0,489340.0,0.6396370621653655,10.0
+Tebu,sulawesi utara,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,sumatera barat,tercatat,ha luas tanam,2023,0.0,489340.0,0.0,13.0
+Tebu,sumatera selatan,tercatat,ha luas tanam,2023,30150.0,489340.0,6.161360199452324,4.0
+Tebu,sumatera utara,tercatat,ha luas tanam,2023,7860.0,489340.0,1.6062451465238894,8.0
+Tebu,yogyakarta,tercatat,ha luas tanam,2023,1340.0,489340.0,0.2738382310867699,12.0
+Pisang,aceh,tercatat,ton produksi,2023,112037.0,9335232.0,1.2001522833069387,15.0
+Pisang,bali,tercatat,ton produksi,2023,147924.0,9335232.0,1.5845776516320107,11.0
+Pisang,banten,tercatat,ton produksi,2023,276434.0,9335232.0,2.96119046639655,6.0
+Pisang,bengkulu,tercatat,ton produksi,2023,20735.0,9335232.0,0.22211552964082737,29.0
+Pisang,gorontalo,tercatat,ton produksi,2023,6156.0,9335232.0,0.06594372801875732,32.0
+Pisang,jakarta,tercatat,ton produksi,2023,33139.0,9335232.0,0.354988499482391,25.0
+Pisang,jambi,tercatat,ton produksi,2023,46028.0,9335232.0,0.49305684100834346,21.0
+Pisang,jawa barat,tercatat,ton produksi,2023,1267922.0,9335232.0,13.58211558105894,3.0
+Pisang,jawa tengah,tercatat,ton produksi,2023,918852.0,9335232.0,9.842840542152567,4.0
+Pisang,jawa timur,tercatat,ton produksi,2023,2807038.0,9335232.0,30.0692901901099,1.0
+Pisang,kalimantan barat,tercatat,ton produksi,2023,147474.0,9335232.0,1.5797572036774232,12.0
+Pisang,kalimantan selatan,tercatat,ton produksi,2023,65842.0,9335232.0,0.705306520502115,20.0
+Pisang,kalimantan tengah,tercatat,ton produksi,2023,40908.0,9335232.0,0.4382108553917032,23.0
+Pisang,kalimantan timur,tercatat,ton produksi,2023,156132.0,9335232.0,1.6725026223236874,10.0
+Pisang,kalimantan utara,tercatat,ton produksi,2023,77430.0,9335232.0,0.8294384113860267,19.0
+Pisang,kep bangka belitung,tercatat,ton produksi,2023,4408.0,9335232.0,0.047218965741826234,34.0
+Pisang,kep riau,tercatat,ton produksi,2023,5782.0,9335232.0,0.06193740016316681,33.0
+Pisang,lampung,tercatat,ton produksi,2023,1322030.0,9335232.0,14.161726243118542,2.0
+Pisang,maluku,tercatat,ton produksi,2023,33029.0,9335232.0,0.3538101677601585,26.0
+Pisang,maluku utara,tercatat,ton produksi,2023,11847.0,9335232.0,0.12690632648444086,31.0
+Pisang,nusa tenggara barat,tercatat,ton produksi,2023,87663.0,9335232.0,0.9390553978733469,17.0
+Pisang,nusa tenggara timur,tercatat,ton produksi,2023,211621.0,9335232.0,2.2669067035505917,7.0
+Pisang,papua,tercatat,ton produksi,2023,11965.0,9335232.0,0.12817035505919938,30.0
+Pisang,papua barat,tercatat,ton produksi,2023,104341.0,9335232.0,1.1177119111769263,16.0
+Pisang,papua barat daya,tidak_tercatat,ton produksi,2023,,9335232.0,,
+Pisang,papua pegunungan,tidak_tercatat,ton produksi,2023,,9335232.0,,
+Pisang,papua selatan,tidak_tercatat,ton produksi,2023,,9335232.0,,
+Pisang,papua tengah,tidak_tercatat,ton produksi,2023,,9335232.0,,
+Pisang,riau,tercatat,ton produksi,2023,27766.0,9335232.0,0.297432350904616,27.0
+Pisang,sulawesi barat,tercatat,ton produksi,2023,184574.0,9335232.0,1.9771763572667502,8.0
+Pisang,sulawesi selatan,tercatat,ton produksi,2023,168284.0,9335232.0,1.8026761413106818,9.0
+Pisang,sulawesi tengah,tercatat,ton produksi,2023,23047.0,9335232.0,0.24688192002084147,28.0
+Pisang,sulawesi tenggara,tercatat,ton produksi,2023,41136.0,9335232.0,0.4406532156886942,22.0
+Pisang,sulawesi utara,tercatat,ton produksi,2023,39606.0,9335232.0,0.4242636926430966,24.0
+Pisang,sumatera barat,tercatat,ton produksi,2023,138782.0,9335232.0,1.4866475734079239,13.0
+Pisang,sumatera selatan,tercatat,ton produksi,2023,586042.0,9335232.0,6.277744356005292,5.0
+Pisang,sumatera utara,tercatat,ton produksi,2023,130725.0,9335232.0,1.4003401308076757,14.0
+Pisang,yogyakarta,tercatat,ton produksi,2023,78534.0,9335232.0,0.8412645770346147,18.0
+Kentang,aceh,tercatat,ton produksi,2023,9109.0,1248513.0,0.7295879177869994,9.0
+Kentang,bali,tercatat,ton produksi,2023,240.0,1248513.0,0.019222867523205605,15.0
+Kentang,banten,tidak_tercatat,ton produksi,2023,,1248513.0,,
+Kentang,bengkulu,tercatat,ton produksi,2023,3291.0,1248513.0,0.26359357091195684,10.0
+Kentang,gorontalo,tidak_tercatat,ton produksi,2023,,1248513.0,,
+Kentang,jakarta,tidak_tercatat,ton produksi,2023,,1248513.0,,
+Kentang,jambi,tercatat,ton produksi,2023,186038.0,1248513.0,14.900765951175519,4.0
+Kentang,jawa barat,tercatat,ton produksi,2023,226420.0,1248513.0,18.135173602517554,3.0
+Kentang,jawa tengah,tercatat,ton produksi,2023,248700.0,1248513.0,19.919696470921807,2.0
+Kentang,jawa timur,tercatat,ton produksi,2023,278804.0,1248513.0,22.330884820582565,1.0
+Kentang,kalimantan barat,tidak_tercatat,ton produksi,2023,,1248513.0,,
+Kentang,kalimantan selatan,tidak_tercatat,ton produksi,2023,,1248513.0,,
+Kentang,kalimantan tengah,tidak_tercatat,ton produksi,2023,,1248513.0,,
+Kentang,kalimantan timur,tidak_tercatat,ton produksi,2023,,1248513.0,,
+Kentang,kalimantan utara,tidak_tercatat,ton produksi,2023,,1248513.0,,
+Kentang,kep bangka belitung,tidak_tercatat,ton produksi,2023,,1248513.0,,
+Kentang,kep riau,tidak_tercatat,ton produksi,2023,,1248513.0,,
+Kentang,lampung,tercatat,ton produksi,2023,183.0,1248513.0,0.014657436486444273,16.0
+Kentang,maluku,tercatat,ton produksi,2023,26.0,1248513.0,0.0020824773150139404,20.0
+Kentang,maluku utara,tidak_tercatat,ton produksi,2023,,1248513.0,,
+Kentang,nusa tenggara barat,tercatat,ton produksi,2023,2201.0,1248513.0,0.17628971424406475,11.0
+Kentang,nusa tenggara timur,tercatat,ton produksi,2023,452.0,1248513.0,0.03620306716870389,14.0
+Kentang,papua,tercatat,ton produksi,2023,28.0,1248513.0,0.0022426678777073207,19.0
+Kentang,papua barat,tercatat,ton produksi,2023,173.0,1248513.0,0.013856483672977375,17.0
+Kentang,papua barat daya,tidak_tercatat,ton produksi,2023,,1248513.0,,
+Kentang,papua pegunungan,tidak_tercatat,ton produksi,2023,,1248513.0,,
+Kentang,papua selatan,tidak_tercatat,ton produksi,2023,,1248513.0,,
+Kentang,papua tengah,tidak_tercatat,ton produksi,2023,,1248513.0,,
+Kentang,riau,tidak_tercatat,ton produksi,2023,,1248513.0,,
+Kentang,sulawesi barat,tercatat,ton produksi,2023,30.0,1248513.0,0.0024028584404007006,18.0
+Kentang,sulawesi selatan,tercatat,ton produksi,2023,59594.0,1248513.0,4.773198196574645,7.0
+Kentang,sulawesi tengah,tercatat,ton produksi,2023,810.0,1248513.0,0.06487717789081891,13.0
+Kentang,sulawesi tenggara,tercatat,ton produksi,2023,1.0,1248513.0,8.009528134669002e-05,21.0
+Kentang,sulawesi utara,tercatat,ton produksi,2023,60217.0,1248513.0,4.823097556853633,6.0
+Kentang,sumatera barat,tercatat,ton produksi,2023,31602.0,1248513.0,2.531171081118098,8.0
+Kentang,sumatera selatan,tercatat,ton produksi,2023,1424.0,1248513.0,0.11405568063768659,12.0
+Kentang,sumatera utara,tercatat,ton produksi,2023,139172.0,1248513.0,11.147020495581545,5.0
+Kentang,yogyakarta,tidak_tercatat,ton produksi,2023,,1248513.0,,
+Kubis,aceh,tercatat,ton produksi,2023,8592.0,1399005.0,0.6141507714411314,12.0
+Kubis,bali,tercatat,ton produksi,2023,24729.0,1399005.0,1.7676134109599322,11.0
+Kubis,banten,tercatat,ton produksi,2023,52.0,1399005.0,0.0037169273876791007,21.0
+Kubis,bengkulu,tercatat,ton produksi,2023,68428.0,1399005.0,4.891190524694336,8.0
+Kubis,gorontalo,tidak_tercatat,ton produksi,2023,,1399005.0,,
+Kubis,jakarta,tercatat,ton produksi,2023,10.0,1399005.0,0.000714793728399827,24.0
+Kubis,jambi,tercatat,ton produksi,2023,87286.0,1399005.0,6.23914853771073,7.0
+Kubis,jawa barat,tercatat,ton produksi,2023,211440.0,1399005.0,15.113598593285943,2.0
+Kubis,jawa tengah,tercatat,ton produksi,2023,188799.0,1399005.0,13.495234112815893,4.0
+Kubis,jawa timur,tercatat,ton produksi,2023,202577.0,1399005.0,14.480076911805176,3.0
+Kubis,kalimantan barat,tidak_tercatat,ton produksi,2023,,1399005.0,,
+Kubis,kalimantan selatan,tercatat,ton produksi,2023,1.0,1399005.0,7.14793728399827e-05,27.0
+Kubis,kalimantan tengah,tidak_tercatat,ton produksi,2023,,1399005.0,,
+Kubis,kalimantan timur,tercatat,ton produksi,2023,4.0,1399005.0,0.0002859174913599308,26.0
+Kubis,kalimantan utara,tidak_tercatat,ton produksi,2023,,1399005.0,,
+Kubis,kep bangka belitung,tidak_tercatat,ton produksi,2023,,1399005.0,,
+Kubis,kep riau,tidak_tercatat,ton produksi,2023,,1399005.0,,
+Kubis,lampung,tercatat,ton produksi,2023,7828.0,1399005.0,0.5595405305913845,13.0
+Kubis,maluku,tercatat,ton produksi,2023,389.0,1399005.0,0.027805476034753272,18.0
+Kubis,maluku utara,tercatat,ton produksi,2023,11.0,1399005.0,0.0007862731012398097,23.0
+Kubis,nusa tenggara barat,tercatat,ton produksi,2023,7633.0,1399005.0,0.545602052887588,14.0
+Kubis,nusa tenggara timur,tercatat,ton produksi,2023,2867.0,1399005.0,0.2049313619322304,17.0
+Kubis,papua,tercatat,ton produksi,2023,3811.0,1399005.0,0.27240788989317405,16.0
+Kubis,papua barat,tercatat,ton produksi,2023,357.0,1399005.0,0.025518136103873823,19.0
+Kubis,papua barat daya,tidak_tercatat,ton produksi,2023,,1399005.0,,
+Kubis,papua pegunungan,tidak_tercatat,ton produksi,2023,,1399005.0,,
+Kubis,papua selatan,tidak_tercatat,ton produksi,2023,,1399005.0,,
+Kubis,papua tengah,tidak_tercatat,ton produksi,2023,,1399005.0,,
+Kubis,riau,tidak_tercatat,ton produksi,2023,,1399005.0,,
+Kubis,sulawesi barat,tercatat,ton produksi,2023,7.0,1399005.0,0.0005003556098798789,25.0
+Kubis,sulawesi selatan,tercatat,ton produksi,2023,51060.0,1399005.0,3.649736777209517,9.0
+Kubis,sulawesi tengah,tercatat,ton produksi,2023,27611.0,1399005.0,1.9736169634847625,10.0
+Kubis,sulawesi tenggara,tercatat,ton produksi,2023,255.0,1399005.0,0.01822724007419559,20.0
+Kubis,sulawesi utara,tercatat,ton produksi,2023,96121.0,1399005.0,6.8706687967519775,6.0
+Kubis,sumatera barat,tercatat,ton produksi,2023,176081.0,1399005.0,12.586159449036993,5.0
+Kubis,sumatera selatan,tercatat,ton produksi,2023,4920.0,1399005.0,0.35167851437271486,15.0
+Kubis,sumatera utara,tercatat,ton produksi,2023,228099.0,1399005.0,16.30437346542721,1.0
+Kubis,yogyakarta,tercatat,ton produksi,2023,35.0,1399005.0,0.002501778049399395,22.0
+Tomat,aceh,tercatat,ton produksi,2023,14431.0,1143788.0,1.261684857683417,12.0
+Tomat,bali,tercatat,ton produksi,2023,5218.0,1143788.0,0.4562034223125264,20.0
+Tomat,banten,tercatat,ton produksi,2023,615.0,1143788.0,0.05376870538946029,31.0
+Tomat,bengkulu,tercatat,ton produksi,2023,36731.0,1143788.0,3.2113468579841715,9.0
+Tomat,gorontalo,tercatat,ton produksi,2023,5480.0,1143788.0,0.479109765096329,19.0
+Tomat,jakarta,tidak_tercatat,ton produksi,2023,,1143788.0,,
+Tomat,jambi,tercatat,ton produksi,2023,40593.0,1143788.0,3.5489968420721323,8.0
+Tomat,jawa barat,tercatat,ton produksi,2023,268073.0,1143788.0,23.437297820924858,1.0
+Tomat,jawa tengah,tercatat,ton produksi,2023,96537.0,1143788.0,8.440113027938743,5.0
+Tomat,jawa timur,tercatat,ton produksi,2023,104092.0,1143788.0,9.10063753073122,3.0
+Tomat,kalimantan barat,tercatat,ton produksi,2023,2775.0,1143788.0,0.24261489017195492,27.0
+Tomat,kalimantan selatan,tercatat,ton produksi,2023,5079.0,1143788.0,0.4440508206066159,21.0
+Tomat,kalimantan tengah,tercatat,ton produksi,2023,3167.0,1143788.0,0.2768869755584077,26.0
+Tomat,kalimantan timur,tercatat,ton produksi,2023,6929.0,1143788.0,0.6057940807212525,18.0
+Tomat,kalimantan utara,tercatat,ton produksi,2023,10010.0,1143788.0,0.8751621804040609,15.0
+Tomat,kep bangka belitung,tercatat,ton produksi,2023,2039.0,1143788.0,0.17826730128310492,29.0
+Tomat,kep riau,tercatat,ton produksi,2023,103.0,1143788.0,0.009005165292868959,33.0
+Tomat,lampung,tercatat,ton produksi,2023,20678.0,1143788.0,1.8078525041353817,11.0
+Tomat,maluku,tercatat,ton produksi,2023,3614.0,1143788.0,0.3159676443536739,25.0
+Tomat,maluku utara,tercatat,ton produksi,2023,8580.0,1143788.0,0.7501390117749094,17.0
+Tomat,nusa tenggara barat,tercatat,ton produksi,2023,30573.0,1143788.0,2.6729603737755596,10.0
+Tomat,nusa tenggara timur,tercatat,ton produksi,2023,11256.0,1143788.0,0.984098451811,14.0
+Tomat,papua,tercatat,ton produksi,2023,4440.0,1143788.0,0.3881838242751279,22.0
+Tomat,papua barat,tercatat,ton produksi,2023,3642.0,1143788.0,0.31841565045270626,24.0
+Tomat,papua barat daya,tidak_tercatat,ton produksi,2023,,1143788.0,,
+Tomat,papua pegunungan,tidak_tercatat,ton produksi,2023,,1143788.0,,
+Tomat,papua selatan,tidak_tercatat,ton produksi,2023,,1143788.0,,
+Tomat,papua tengah,tidak_tercatat,ton produksi,2023,,1143788.0,,
+Tomat,riau,tercatat,ton produksi,2023,228.0,1143788.0,0.019933763949263324,32.0
+Tomat,sulawesi barat,tercatat,ton produksi,2023,2609.0,1143788.0,0.2281017111562632,28.0
+Tomat,sulawesi selatan,tercatat,ton produksi,2023,64804.0,1143788.0,5.665735258631845,6.0
+Tomat,sulawesi tengah,tercatat,ton produksi,2023,13718.0,1143788.0,1.1993481309473433,13.0
+Tomat,sulawesi tenggara,tercatat,ton produksi,2023,4355.0,1143788.0,0.38075237718877974,23.0
+Tomat,sulawesi utara,tercatat,ton produksi,2023,59235.0,1143788.0,5.178844331292162,7.0
+Tomat,sumatera barat,tercatat,ton produksi,2023,100429.0,1143788.0,8.780385875704239,4.0
+Tomat,sumatera selatan,tercatat,ton produksi,2023,8781.0,1143788.0,0.7677121984143915,16.0
+Tomat,sumatera utara,tercatat,ton produksi,2023,203868.0,1143788.0,17.823932407054453,2.0
+Tomat,yogyakarta,tercatat,ton produksi,2023,1104.0,1143788.0,0.09652138333327505,30.0
+Cabai,aceh,tercatat,ton produksi (cabai besar + rawit),2023,170835.0,3061260.0,5.580545265674918,6.0
+Cabai,bali,tercatat,ton produksi (cabai besar + rawit),2023,27606.0,3061260.0,0.9017855392877442,14.0
+Cabai,banten,tercatat,ton produksi (cabai besar + rawit),2023,8357.0,3061260.0,0.2729921666242005,26.0
+Cabai,bengkulu,tercatat,ton produksi (cabai besar + rawit),2023,78422.0,3061260.0,2.5617556169681763,9.0
+Cabai,gorontalo,tercatat,ton produksi (cabai besar + rawit),2023,16770.0,3061260.0,0.5478136453617138,18.0
+Cabai,jakarta,tercatat,ton produksi (cabai besar + rawit),2023,1.0,3061260.0,3.266628773772891e-05,34.0
+Cabai,jambi,tercatat,ton produksi (cabai besar + rawit),2023,173943.0,3061260.0,5.68207208796378,5.0
+Cabai,jawa barat,tercatat,ton produksi (cabai besar + rawit),2023,488957.0,3061260.0,15.972410053376715,2.0
+Cabai,jawa tengah,tercatat,ton produksi (cabai besar + rawit),2023,486129.0,3061260.0,15.880029791654419,3.0
+Cabai,jawa timur,tercatat,ton produksi (cabai besar + rawit),2023,677469.0,3061260.0,22.130397287391464,1.0
+Cabai,kalimantan barat,tercatat,ton produksi (cabai besar + rawit),2023,11361.0,3061260.0,0.37112169498833814,24.0
+Cabai,kalimantan selatan,tercatat,ton produksi (cabai besar + rawit),2023,22018.0,3061260.0,0.7192463234093152,17.0
+Cabai,kalimantan tengah,tercatat,ton produksi (cabai besar + rawit),2023,7968.0,3061260.0,0.26028498069422396,28.0
+Cabai,kalimantan timur,tercatat,ton produksi (cabai besar + rawit),2023,12300.0,3061260.0,0.40179533917406557,22.0
+Cabai,kalimantan utara,tercatat,ton produksi (cabai besar + rawit),2023,13000.0,3061260.0,0.4246617405904758,20.0
+Cabai,kep bangka belitung,tercatat,ton produksi (cabai besar + rawit),2023,12778.0,3061260.0,0.41740982471269994,21.0
+Cabai,kep riau,tercatat,ton produksi (cabai besar + rawit),2023,4674.0,3061260.0,0.1526822288861449,32.0
+Cabai,lampung,tercatat,ton produksi (cabai besar + rawit),2023,43088.0,3061260.0,1.4075250060432631,12.0
+Cabai,maluku,tercatat,ton produksi (cabai besar + rawit),2023,6393.0,3061260.0,0.20883557750730092,31.0
+Cabai,maluku utara,tercatat,ton produksi (cabai besar + rawit),2023,9137.0,3061260.0,0.298471871059629,25.0
+Cabai,nusa tenggara barat,tercatat,ton produksi (cabai besar + rawit),2023,83908.0,3061260.0,2.740962871497357,8.0
+Cabai,nusa tenggara timur,tercatat,ton produksi (cabai besar + rawit),2023,12267.0,3061260.0,0.4007173516787205,23.0
+Cabai,papua,tercatat,ton produksi (cabai besar + rawit),2023,7367.0,3061260.0,0.24065254176384884,30.0
+Cabai,papua barat,tercatat,ton produksi (cabai besar + rawit),2023,4326.0,3061260.0,0.14131436075341527,33.0
+Cabai,papua barat daya,tidak_tercatat,ton produksi (cabai besar + rawit),2023,,3061260.0,,
+Cabai,papua pegunungan,tidak_tercatat,ton produksi (cabai besar + rawit),2023,,3061260.0,,
+Cabai,papua selatan,tidak_tercatat,ton produksi (cabai besar + rawit),2023,,3061260.0,,
+Cabai,papua tengah,tidak_tercatat,ton produksi (cabai besar + rawit),2023,,3061260.0,,
+Cabai,riau,tercatat,ton produksi (cabai besar + rawit),2023,16486.0,3061260.0,0.5385364196441987,19.0
+Cabai,sulawesi barat,tercatat,ton produksi (cabai besar + rawit),2023,7735.0,3061260.0,0.2526737356513331,29.0
+Cabai,sulawesi selatan,tercatat,ton produksi (cabai besar + rawit),2023,44930.0,3061260.0,1.4676963080561598,11.0
+Cabai,sulawesi tengah,tercatat,ton produksi (cabai besar + rawit),2023,30682.0,3061260.0,1.0022670403689984,13.0
+Cabai,sulawesi tenggara,tercatat,ton produksi (cabai besar + rawit),2023,7978.0,3061260.0,0.2606116435716012,27.0
+Cabai,sulawesi utara,tercatat,ton produksi (cabai besar + rawit),2023,26005.0,3061260.0,0.8494868126196403,15.0
+Cabai,sumatera barat,tercatat,ton produksi (cabai besar + rawit),2023,152532.0,3061260.0,4.982654201211266,7.0
+Cabai,sumatera selatan,tercatat,ton produksi (cabai besar + rawit),2023,23036.0,3061260.0,0.7525006043263232,16.0
+Cabai,sumatera utara,tercatat,ton produksi (cabai besar + rawit),2023,304797.0,3061260.0,9.956586503596558,4.0
+Cabai,yogyakarta,tercatat,ton produksi (cabai besar + rawit),2023,68006.0,3061260.0,2.221503563891992,10.0
+Nanas,aceh,tercatat,ton produksi,2023,19847.0,3156576.0,0.6287508997090518,15.0
+Nanas,bali,tercatat,ton produksi,2023,385.0,3156576.0,0.012196760033656722,28.0
+Nanas,banten,tercatat,ton produksi,2023,115.0,3156576.0,0.003643188062001359,33.0
+Nanas,bengkulu,tercatat,ton produksi,2023,519.0,3156576.0,0.016441866123293087,25.0
+Nanas,gorontalo,tercatat,ton produksi,2023,160.0,3156576.0,0.005068783390610586,32.0
+Nanas,jakarta,tercatat,ton produksi,2023,1.0,3156576.0,3.1679896191316164e-05,34.0
+Nanas,jambi,tercatat,ton produksi,2023,186605.0,3156576.0,5.911627028780552,6.0
+Nanas,jawa barat,tercatat,ton produksi,2023,171332.0,3156576.0,5.42777997425058,7.0
+Nanas,jawa tengah,tercatat,ton produksi,2023,282633.0,3156576.0,8.95378410024026,5.0
+Nanas,jawa timur,tercatat,ton produksi,2023,435679.0,3156576.0,13.802265492736435,3.0
+Nanas,kalimantan barat,tercatat,ton produksi,2023,129704.0,3156576.0,4.109009255598471,9.0
+Nanas,kalimantan selatan,tercatat,ton produksi,2023,14756.0,3156576.0,0.4674685481990613,16.0
+Nanas,kalimantan tengah,tercatat,ton produksi,2023,11130.0,3156576.0,0.3525972446093489,17.0
+Nanas,kalimantan timur,tercatat,ton produksi,2023,24867.0,3156576.0,0.787783978589459,12.0
+Nanas,kalimantan utara,tercatat,ton produksi,2023,788.0,3156576.0,0.024963758198757135,23.0
+Nanas,kep bangka belitung,tercatat,ton produksi,2023,5882.0,3156576.0,0.18634114939732166,20.0
+Nanas,kep riau,tercatat,ton produksi,2023,7339.0,3156576.0,0.2324987581480693,18.0
+Nanas,lampung,tercatat,ton produksi,2023,722847.0,3156576.0,22.899717922204314,1.0
+Nanas,maluku,tercatat,ton produksi,2023,505.0,3156576.0,0.015998347576614662,26.0
+Nanas,maluku utara,tercatat,ton produksi,2023,468.0,3156576.0,0.014826191417535963,27.0
+Nanas,nusa tenggara barat,tercatat,ton produksi,2023,25521.0,3156576.0,0.8085026306985796,11.0
+Nanas,nusa tenggara timur,tercatat,ton produksi,2023,23234.0,3156576.0,0.7360507081090397,13.0
+Nanas,papua,tercatat,ton produksi,2023,217.0,3156576.0,0.006874537473515607,31.0
+Nanas,papua barat,tercatat,ton produksi,2023,373.0,3156576.0,0.011816601279360928,29.0
+Nanas,papua barat daya,tidak_tercatat,ton produksi,2023,,3156576.0,,
+Nanas,papua pegunungan,tidak_tercatat,ton produksi,2023,,3156576.0,,
+Nanas,papua selatan,tidak_tercatat,ton produksi,2023,,3156576.0,,
+Nanas,papua tengah,tidak_tercatat,ton produksi,2023,,3156576.0,,
+Nanas,riau,tercatat,ton produksi,2023,379025.0,3156576.0,12.007472653913608,4.0
+Nanas,sulawesi barat,tercatat,ton produksi,2023,3093.0,3156576.0,0.09798591891974089,21.0
+Nanas,sulawesi selatan,tercatat,ton produksi,2023,6475.0,3156576.0,0.20512732783877213,19.0
+Nanas,sulawesi tengah,tercatat,ton produksi,2023,31381.0,3156576.0,0.9941468223796924,10.0
+Nanas,sulawesi tenggara,tercatat,ton produksi,2023,23003.0,3156576.0,0.7287326520888456,14.0
+Nanas,sulawesi utara,tercatat,ton produksi,2023,557.0,3156576.0,0.0176457021785631,24.0
+Nanas,sumatera barat,tercatat,ton produksi,2023,235.0,3156576.0,0.007444775604959298,30.0
+Nanas,sumatera selatan,tercatat,ton produksi,2023,477430.0,3156576.0,15.124932838620076,2.0
+Nanas,sumatera utara,tercatat,ton produksi,2023,169681.0,3156576.0,5.375476465638718,8.0
+Nanas,yogyakarta,tercatat,ton produksi,2023,789.0,3156576.0,0.02499543809494845,22.0

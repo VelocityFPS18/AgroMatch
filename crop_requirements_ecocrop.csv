@@ -1,0 +1,19 @@
+﻿tanaman,item_faostat,t_abs_min,t_opt_min,t_opt_max,t_abs_max,r_abs_min,r_opt_min,r_opt_max,r_abs_max,e_abs_min,e_opt_min,e_opt_max,e_abs_max,catatan,sumber,status_verifikasi
+Padi,Rice,10.0,20.0,30.0,36.0,1000.0,1500.0,2000.0,4000.0,0,0,800,2500.0,,"FAO EcoCrop: Oryza sativa (suhu, hujan, ALTMX); elevasi minimum dan optimum dari draf, belum diverifikasi",SEBAGIAN
+Jagung,Maize (corn),10.0,18.0,33.0,47.0,400.0,600.0,1200.0,1800.0,0,0,1200,4000.0,,"FAO EcoCrop: Zea mays (suhu, hujan, ALTMX); elevasi minimum dan optimum dari draf, belum diverifikasi",SEBAGIAN
+Singkong,"Cassava, fresh",10.0,20.0,29.0,35.0,500.0,1000.0,1500.0,5000.0,0,0,800,2000.0,,"FAO EcoCrop: Manihot esculenta (suhu, hujan, ALTMX); elevasi minimum dan optimum dari draf, belum diverifikasi",SEBAGIAN
+Kelapa sawit,Oil palm fruit,12.0,20.0,35.0,38.0,1000.0,1500.0,3000.0,8000.0,0,0,400,1300.0,,"FAO EcoCrop: Elaeis guineensis (suhu, hujan, ALTMX); elevasi minimum dan optimum dari draf, belum diverifikasi",SEBAGIAN
+Kelapa,"Coconuts, in shell",14.0,22.0,34.0,38.0,650.0,1200.0,2400.0,4000.0,0,0,400,1500.0,,"FAO EcoCrop: Cocos nucifera (suhu, hujan, ALTMX); elevasi minimum dan optimum dari draf, belum diverifikasi",SEBAGIAN
+Karet,Natural rubber in primary forms,10.0,24.0,33.0,45.0,1200.0,2000.0,4000.0,6000.0,0,0,400,500.0,,"FAO EcoCrop: Hevea brasiliensis (suhu, hujan, ALTMX); elevasi minimum dan optimum dari draf, belum diverifikasi",SEBAGIAN
+Kakao,Cocoa beans,10.0,21.0,32.0,38.0,900.0,1200.0,3000.0,7600.0,0,0,600,900.0,,"FAO EcoCrop: Theobroma cacao (suhu, hujan, ALTMX); elevasi minimum dan optimum dari draf, belum diverifikasi",SEBAGIAN
+Kopi robusta,"Coffee, green",12.0,20.0,30.0,36.0,900.0,1700.0,3000.0,4000.0,0,300,800,1300.0,,"FAO EcoCrop: Coffea canephora (suhu, hujan, ALTMX); elevasi minimum dan optimum dari draf, belum diverifikasi",SEBAGIAN
+Kopi arabika,"Coffee, green",10.0,14.0,28.0,34.0,750.0,1400.0,2300.0,4200.0,600,1000,1800,2800.0,,"FAO EcoCrop: Coffea arabica (suhu, hujan, ALTMX); elevasi minimum dan optimum dari draf, belum diverifikasi",SEBAGIAN
+Teh,Tea leaves,8.0,20.0,30.0,35.0,1000.0,1400.0,2000.0,5000.0,400,800,1800,2200.0,,"FAO EcoCrop: Camellia sinensis (suhu, hujan, ALTMX); elevasi minimum dan optimum dari draf, belum diverifikasi",SEBAGIAN
+Tebu,Sugar cane,15.0,24.0,37.0,41.0,1000.0,1500.0,2000.0,5000.0,0,0,800,1600.0,,"FAO EcoCrop: Saccharum officinarum (suhu, hujan, ALTMX); elevasi minimum dan optimum dari draf, belum diverifikasi",SEBAGIAN
+Pisang,Bananas,12.0,23.0,33.0,42.0,650.0,1200.0,3600.0,5000.0,0,0,800,2400.0,,"FAO EcoCrop: Musa acuminata (suhu, hujan, ALTMX); elevasi minimum dan optimum dari draf, belum diverifikasi",SEBAGIAN
+Kentang,Potatoes,7.0,15.0,25.0,30.0,250.0,500.0,800.0,2000.0,600,1000,2200,2800.0,,"FAO EcoCrop: Solanum tuberosum (suhu, hujan, ALTMX); elevasi minimum dan optimum dari draf, belum diverifikasi",SEBAGIAN
+Kubis,Cabbages,7.0,15.0,24.0,32.0,300.0,500.0,1000.0,2500.0,300,800,2000,2000.0,,"FAO EcoCrop: Brassica oleracea var. capitata (suhu, hujan, ALTMX); elevasi minimum dan optimum dari draf, belum diverifikasi",SEBAGIAN
+Tomat,Tomatoes,7.0,20.0,27.0,35.0,400.0,600.0,1300.0,1800.0,0,0,1500,2400.0,,"FAO EcoCrop: Lycopersicon esculentum (suhu, hujan, ALTMX); elevasi minimum dan optimum dari draf, belum diverifikasi",SEBAGIAN
+Cabai,"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",8.0,17.0,30.0,35.0,500.0,600.0,1250.0,1700.0,0,0,1200,3000.0,,"FAO EcoCrop: Capsicum annuum (suhu, hujan, ALTMX); elevasi minimum dan optimum dari draf, belum diverifikasi",SEBAGIAN
+Cengkeh,"Cloves (whole stems), raw",20.0,24.0,34.0,38.0,1200.0,1500.0,3600.0,4000.0,0,0,800,900.0,,"FAO EcoCrop: Eugenia aromatica (suhu, hujan, ALTMX); elevasi minimum dan optimum dari draf, belum diverifikasi",SEBAGIAN
+Nanas,Pineapples,10.0,21.0,30.0,36.0,550.0,800.0,2500.0,3500.0,0,0,600,1800.0,,"FAO EcoCrop: Ananas comosus (suhu, hujan, ALTMX); elevasi minimum dan optimum dari draf, belum diverifikasi",SEBAGIAN

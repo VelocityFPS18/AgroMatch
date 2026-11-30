@@ -1,0 +1,10 @@
+﻿tahap,pemeriksaan,hasil,keputusan
+A,Kolom dibuang,"['Domain Code', 'Domain', 'Area Code (M49)', 'Area', 'Year Code']",Terbukti konstan atau identik dengan Year
+C,carry_forward_suspect,10,"Ditandai, nilai tidak diubah"
+C,elemen_turunan,90,Redundan terhadap Agricultural Use
+C,nol_dipertahankan,10,"K2O Production = 0, nol nyata, tidak diimputasi"
+D,Baris / duplikasi / missing,210 / 0 / 0,Sesuai harapan
+E,Wide vs long,"jumlah nilai identik, 30 baris",Konsisten
+E,Penanda wide,"Suplai_t, Selisih_neraca_pct, neraca_seimbang, cf_Prod, cf_Use","Informasi tambahan, bukan filter"
+G,df_fert tidak dimodifikasi,True,Terverifikasi dengan hash
+F,File output,"fert_cleaned_long.parquet, fert_cleaned.parquet, fert_cleaned.csv",Tersimpan
