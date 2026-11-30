@@ -1,9 +1,9 @@
-# AgroMatch: Test Run (DRAF)
+# AgroMatch
 
-STATUS: test run. Rentang kebutuhan tumbuh 18 tanaman ditulis dari ingatan umum agronomi
+Rentang kebutuhan tumbuh 18 tanaman ditulis dari ingatan umum agronomi
 dan BELUM diverifikasi ke FAO EcoCrop atau pedoman BBSDLP. Hasil bukan kesimpulan final.
 
-## File utama (C:\Users\WIN10\AgroMatch_Final)
+## File utama
 - climate_cleaned.parquet, cleaning_report.csv : iklim 612 grid, 2016-2025
 - crops_cleaned.parquet / _long / .csv, crops_cleaning_report.csv : FAOSTAT Crops, 60 komoditas
 - fert_cleaned.parquet / _long / .csv, fert_cleaning_report.csv : FAOSTAT Fertilizers
@@ -26,7 +26,3 @@ berbobot (0,6/0,4), elevasi sebagai gerbang. Kelas: >=0,8 Sangat sesuai, 0,5-0,8
 6. Data pupuk 2023-2024 diduga carry-forward.
 7. Hujan ekstrem Papua tengah (>8.000 mm/th, 13 grid) belum bisa dipastikan nyata.
 8. Bobot dan ambang kelas adalah asumsi.
-
-## Koreksi path
-FAOSTAT dan Kaggle: C:\Users\WIN10\Agromatch\Dataset\...
-Nama file Kaggle: Crop_recommendation.csv
