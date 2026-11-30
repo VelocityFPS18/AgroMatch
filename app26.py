@@ -1,5 +1,5 @@
 """AgroMatch - Kesesuaian Iklim dan Elevasi 18 Tanaman.
-Jalankan: streamlit run app26.py
+Jalankan: streamlit run app.py
 Data utama: agromatch_final.parquet, grid_profile.parquet,
 crops_cleaned.parquet.
 Data opsional: crop_soil_requirements.csv, crop_requirements_final.csv, crop_bulan_kering.csv,
